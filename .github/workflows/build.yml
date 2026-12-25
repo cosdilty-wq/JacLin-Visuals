@@ -30,7 +30,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          ZIP=$(find . -maxdepth 1 -name '*.zip' -print -quit)
+          ZIP=$(find . -maxdepth 1 -name 'JacLin_Visuals_V0.2_SOURCE.zip' -print -quit)
           test -n "$ZIP" || { echo "ZIP not found"; exit 1; }
           mkdir extracted
           unzip -q "$ZIP" -d extracted
